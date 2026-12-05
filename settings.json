@@ -1,12 +1,42 @@
 {
 	"thresholds": {
-		"local": 0.4,
+		"local": 0.3,
 		"cloud": 0.7
 	},
 	"floors": [
 		{
 			"name": "Entrada",
 			"description": "La puerta a la calle. Me voy, quiero salir, bajo a la calle, me voy a casa.",
+			"closed": false
+		},
+		{
+			"name": "Dentista",
+			"description": "",
+			"closed": false
+		},
+		{
+			"name": "Estudio Contable",
+			"description": "",
+			"closed": false
+		},
+		{
+			"name": "Gimnasio",
+			"description": "",
+			"closed": false
+		},
+		{
+			"name": "Escuela de Idiomas",
+			"description": "",
+			"closed": false
+		},
+		{
+			"name": "Veterinaria",
+			"description": "",
+			"closed": false
+		},
+		{
+			"name": "Agencia de diseño",
+			"description": "",
 			"closed": false
 		},
 		{
